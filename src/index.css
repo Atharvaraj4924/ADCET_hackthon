@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global styles for KREDZ */
+body {
+  @apply bg-slate-950 text-slate-100 antialiased;
+}
+
+.kredz-gradient-bg {
+  background-image: radial-gradient(circle at top left, rgba(79, 70, 229, 0.24), transparent 55%),
+    radial-gradient(circle at bottom right, rgba(34, 197, 94, 0.24), transparent 55%);
+}
+
+.kredz-card {
+  @apply bg-slate-900/80 backdrop-blur-xl border border-slate-800 rounded-3xl shadow-soft-glow;
+}
+
